@@ -1,0 +1,21 @@
+Dec 10 08:00:01 testhost sshd[1001]: Accepted password for bob from 192.0.2.80 port 50100 ssh2
+Dec 10 08:01:10 testhost sshd[1002]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.10  user=root
+Dec 10 08:01:10 testhost sshd[1002]: Failed password for root from 203.0.113.10 port 40001 ssh2
+Dec 10 08:01:12 testhost sshd[1002]: Failed password for root from 203.0.113.10 port 40001 ssh2
+Dec 10 08:01:14 testhost sshd[1002]: Failed password for root from 203.0.113.10 port 40001 ssh2
+Dec 10 08:01:16 testhost sshd[1002]: Failed password for root from 203.0.113.10 port 40001 ssh2
+Dec 10 08:01:16 testhost sshd[1002]: Connection closed by 203.0.113.10 [preauth]
+Dec 10 08:02:00 testhost sshd[1003]: Invalid user admin from 203.0.113.10
+Dec 10 08:02:01 testhost sshd[1003]: Failed password for invalid user admin from 203.0.113.10 port 40002 ssh2
+Dec 10 08:02:03 testhost sshd[1003]: Failed password for invalid user admin from 203.0.113.10 port 40002 ssh2
+Dec 10 08:02:05 testhost sshd[1003]: Failed password for invalid user admin from 203.0.113.10 port 40002 ssh2
+Dec 10 08:10:00 testhost sshd[1004]: Failed password for alice from 198.51.100.23 port 51000 ssh2
+Dec 10 08:10:04 testhost sshd[1004]: Failed password for alice from 198.51.100.23 port 51000 ssh2
+Dec 10 08:10:08 testhost sshd[1004]: Failed password for alice from 198.51.100.23 port 51000 ssh2
+Dec 10 08:10:12 testhost sshd[1004]: Failed password for alice from 198.51.100.23 port 51000 ssh2
+Dec 10 08:10:20 testhost sshd[1005]: Accepted password for alice from 198.51.100.23 port 51001 ssh2
+Dec 10 08:20:00 testhost sshd[1006]: Invalid user test from 192.0.2.55
+Dec 10 08:20:01 testhost sshd[1006]: Failed password for invalid user test from 192.0.2.55 port 52000 ssh2
+Dec 10 08:20:30 testhost sshd[1007]: Invalid user oracle from 192.0.2.55
+Dec 10 08:20:31 testhost sshd[1007]: Failed password for invalid user oracle from 192.0.2.55 port 52001 ssh2
+Dec 10 08:30:00 testhost sshd[1008]: Received disconnect from 192.0.2.80 port 50100:11: disconnected by user
