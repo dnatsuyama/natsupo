@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated reports
+report.txt
+*_report.txt
+
+# Large downloaded datasets (link to Loghub in the README instead)
+sample_logs/OpenSSH_*.log
+
+# Environment and editor files
+.env
+.vscode/
